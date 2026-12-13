@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "abdallah elhdad", email = "abdallahselhdad@gmail.com" }
 ]
-requires-python = ">=3.6"
+requires-python = ">=3.12"
 dependencies = [
     "datasets>=2.4.0",
     "ipykernel>=5.5.6",
@@ -14,7 +14,9 @@ dependencies = [
     "matplotlib>=3.3.4",
     "numpy>=1.19.5",
     "pandas>=0.25.3",
+    "pyarrow>=6.0.1",
     "requests>=2.27.1",
+    "scipy>=1.14",
     "seaborn>=0.11.2",
 ]
 
